@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: simple-rest-api-application
+
+server:
+  shutdown: graceful
